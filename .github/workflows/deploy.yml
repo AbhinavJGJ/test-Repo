@@ -19,3 +19,8 @@ jobs:
           client-id: 3c970fa0-f80a-4d56-acdb-c3a956ad1095
           tenant-id: d6240b2a-4029-4a82-9f6f-622ea4b2851a
           subscription-id: f3886b36-843f-47a1-a520-86b3699a8245
+      - name: Deploy to Web App
+        uses: azure/webapps-deploy@v3
+        with:
+          app-name: mytestwebapp-linux   # 👈 YOUR APP NAME
+          package: .
