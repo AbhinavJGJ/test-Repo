@@ -22,5 +22,5 @@ jobs:
       - name: Deploy to Web App
         uses: azure/webapps-deploy@v3
         with:
-          app-name: mytestwebapp-linux   # 👈 YOUR APP NAME
+          app-name: nodejs-webapp   # 👈 YOUR APP NAME
           package: .
